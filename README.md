@@ -1,5 +1,7 @@
 # LightWrite
 
+Free and MIT licensed. If it is useful, you can tip for developing it: https://ko-fi.com/dinidh
+
 A menu-bar app that records process evidence while a document is written in Apple Pages: how the text grew over time, how many keys were pressed, and when large blocks appeared at once. Each log is hash-chained so later edits to it can be detected. Part of the Light family (LightTable, LightPod, LightSwitch).
 
 It replaces `pageswatch` (a Python script with a Swift helper and an AppleScript launcher). That chain of separate processes never held its macOS permissions reliably, so the key count always read 0. LightWrite does everything inside one signed app process, so Input Monitoring and Automation belong to LightWrite itself. The log format is unchanged: old PagesWatch logs verify in LightWrite, and LightWrite logs verify with `pageswatch --verify`.
