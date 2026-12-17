@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en-GB</string>
+	<key>CFBundleDisplayName</key>
+	<string>LightWrite</string>
+	<key>CFBundleExecutable</key>
+	<string>LightWrite</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.dinidh.lightwrite</string>
+	<key>CFBundleName</key>
+	<string>LightWrite</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>1.0.0</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>LightWrite reads the text of the Pages document you are writing, to log how it grows. Nothing leaves this Mac.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Only when Camera evidence photos is on: while you type in Pages, LightWrite takes a small photo every 5 to 15 minutes and keeps it with the writing's log, on this Mac only.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
